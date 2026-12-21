@@ -1,0 +1,501 @@
+state,year,treated,uninsured_rate
+Alabama,2010,0,0.189
+Alabama,2011,0,0.183
+Alabama,2012,0,0.176
+Alabama,2013,0,0.169
+Alabama,2014,0,0.163
+Alabama,2015,0,0.159
+Alabama,2016,0,0.156
+Alabama,2017,0,0.153
+Alabama,2018,0,0.150
+Alabama,2019,0,0.147
+Alaska,2010,1,0.178
+Alaska,2011,1,0.172
+Alaska,2012,1,0.165
+Alaska,2013,1,0.158
+Alaska,2014,1,0.143
+Alaska,2015,1,0.129
+Alaska,2016,1,0.122
+Alaska,2017,1,0.119
+Alaska,2018,1,0.116
+Alaska,2019,1,0.113
+Arizona,2010,1,0.221
+Arizona,2011,1,0.215
+Arizona,2012,1,0.208
+Arizona,2013,1,0.201
+Arizona,2014,1,0.179
+Arizona,2015,1,0.163
+Arizona,2016,1,0.156
+Arizona,2017,1,0.152
+Arizona,2018,1,0.149
+Arizona,2019,1,0.146
+Arkansas,2010,1,0.205
+Arkansas,2011,1,0.199
+Arkansas,2012,1,0.192
+Arkansas,2013,1,0.185
+Arkansas,2014,1,0.163
+Arkansas,2015,1,0.146
+Arkansas,2016,1,0.139
+Arkansas,2017,1,0.135
+Arkansas,2018,1,0.132
+Arkansas,2019,1,0.129
+California,2010,1,0.215
+California,2011,1,0.209
+California,2012,1,0.202
+California,2013,1,0.195
+California,2014,1,0.169
+California,2015,1,0.153
+California,2016,1,0.146
+California,2017,1,0.142
+California,2018,1,0.139
+California,2019,1,0.136
+Colorado,2010,1,0.198
+Colorado,2011,1,0.192
+Colorado,2012,1,0.185
+Colorado,2013,1,0.178
+Colorado,2014,1,0.156
+Colorado,2015,1,0.140
+Colorado,2016,1,0.133
+Colorado,2017,1,0.129
+Colorado,2018,1,0.126
+Colorado,2019,1,0.123
+Connecticut,2010,1,0.165
+Connecticut,2011,1,0.159
+Connecticut,2012,1,0.152
+Connecticut,2013,1,0.145
+Connecticut,2014,1,0.126
+Connecticut,2015,1,0.113
+Connecticut,2016,1,0.109
+Connecticut,2017,1,0.106
+Connecticut,2018,1,0.103
+Connecticut,2019,1,0.100
+Delaware,2010,1,0.172
+Delaware,2011,1,0.166
+Delaware,2012,1,0.159
+Delaware,2013,1,0.152
+Delaware,2014,1,0.133
+Delaware,2015,1,0.119
+Delaware,2016,1,0.115
+Delaware,2017,1,0.112
+Delaware,2018,1,0.109
+Delaware,2019,1,0.106
+Florida,2010,0,0.235
+Florida,2011,0,0.229
+Florida,2012,0,0.222
+Florida,2013,0,0.215
+Florida,2014,0,0.209
+Florida,2015,0,0.203
+Florida,2016,0,0.199
+Florida,2017,0,0.196
+Florida,2018,0,0.193
+Florida,2019,0,0.190
+Georgia,2010,0,0.218
+Georgia,2011,0,0.212
+Georgia,2012,0,0.205
+Georgia,2013,0,0.198
+Georgia,2014,0,0.192
+Georgia,2015,0,0.186
+Georgia,2016,0,0.182
+Georgia,2017,0,0.179
+Georgia,2018,0,0.176
+Georgia,2019,0,0.173
+Hawaii,2010,1,0.158
+Hawaii,2011,1,0.152
+Hawaii,2012,1,0.145
+Hawaii,2013,1,0.138
+Hawaii,2014,1,0.119
+Hawaii,2015,1,0.106
+Hawaii,2016,1,0.102
+Hawaii,2017,1,0.099
+Hawaii,2018,1,0.096
+Hawaii,2019,1,0.093
+Idaho,2010,0,0.195
+Idaho,2011,0,0.189
+Idaho,2012,0,0.182
+Idaho,2013,0,0.175
+Idaho,2014,0,0.169
+Idaho,2015,0,0.163
+Idaho,2016,0,0.159
+Idaho,2017,0,0.156
+Idaho,2018,0,0.153
+Idaho,2019,0,0.150
+Illinois,2010,1,0.185
+Illinois,2011,1,0.179
+Illinois,2012,1,0.172
+Illinois,2013,1,0.165
+Illinois,2014,1,0.143
+Illinois,2015,1,0.129
+Illinois,2016,1,0.125
+Illinois,2017,1,0.122
+Illinois,2018,1,0.119
+Illinois,2019,1,0.116
+Indiana,2010,0,0.192
+Indiana,2011,0,0.186
+Indiana,2012,0,0.179
+Indiana,2013,0,0.172
+Indiana,2014,0,0.166
+Indiana,2015,0,0.160
+Indiana,2016,0,0.156
+Indiana,2017,0,0.153
+Indiana,2018,0,0.150
+Indiana,2019,0,0.147
+Iowa,2010,1,0.168
+Iowa,2011,1,0.162
+Iowa,2012,1,0.155
+Iowa,2013,1,0.148
+Iowa,2014,1,0.129
+Iowa,2015,1,0.116
+Iowa,2016,1,0.112
+Iowa,2017,1,0.109
+Iowa,2018,1,0.106
+Iowa,2019,1,0.103
+Kansas,2010,0,0.188
+Kansas,2011,0,0.182
+Kansas,2012,0,0.175
+Kansas,2013,0,0.168
+Kansas,2014,0,0.162
+Kansas,2015,0,0.156
+Kansas,2016,0,0.152
+Kansas,2017,0,0.149
+Kansas,2018,0,0.146
+Kansas,2019,0,0.143
+Kentucky,2010,1,0.195
+Kentucky,2011,1,0.189
+Kentucky,2012,1,0.182
+Kentucky,2013,1,0.175
+Kentucky,2014,1,0.149
+Kentucky,2015,1,0.133
+Kentucky,2016,1,0.129
+Kentucky,2017,1,0.126
+Kentucky,2018,1,0.123
+Kentucky,2019,1,0.120
+Louisiana,2010,0,0.225
+Louisiana,2011,0,0.219
+Louisiana,2012,0,0.212
+Louisiana,2013,0,0.205
+Louisiana,2014,0,0.199
+Louisiana,2015,0,0.193
+Louisiana,2016,0,0.189
+Louisiana,2017,0,0.186
+Louisiana,2018,0,0.183
+Louisiana,2019,0,0.180
+Maine,2010,0,0.175
+Maine,2011,0,0.169
+Maine,2012,0,0.162
+Maine,2013,0,0.155
+Maine,2014,0,0.149
+Maine,2015,0,0.143
+Maine,2016,0,0.139
+Maine,2017,0,0.136
+Maine,2018,0,0.133
+Maine,2019,0,0.130
+Maryland,2010,1,0.182
+Maryland,2011,1,0.176
+Maryland,2012,1,0.169
+Maryland,2013,1,0.162
+Maryland,2014,1,0.140
+Maryland,2015,1,0.126
+Maryland,2016,1,0.122
+Maryland,2017,1,0.119
+Maryland,2018,1,0.116
+Maryland,2019,1,0.113
+Massachusetts,2010,1,0.145
+Massachusetts,2011,1,0.139
+Massachusetts,2012,1,0.132
+Massachusetts,2013,1,0.125
+Massachusetts,2014,1,0.106
+Massachusetts,2015,1,0.093
+Massachusetts,2016,1,0.089
+Massachusetts,2017,1,0.086
+Massachusetts,2018,1,0.083
+Massachusetts,2019,1,0.080
+Michigan,2010,1,0.198
+Michigan,2011,1,0.192
+Michigan,2012,1,0.185
+Michigan,2013,1,0.178
+Michigan,2014,1,0.156
+Michigan,2015,1,0.140
+Michigan,2016,1,0.136
+Michigan,2017,1,0.133
+Michigan,2018,1,0.130
+Michigan,2019,1,0.127
+Minnesota,2010,1,0.162
+Minnesota,2011,1,0.156
+Minnesota,2012,1,0.149
+Minnesota,2013,1,0.142
+Minnesota,2014,1,0.123
+Minnesota,2015,1,0.110
+Minnesota,2016,1,0.106
+Minnesota,2017,1,0.103
+Minnesota,2018,1,0.100
+Minnesota,2019,1,0.097
+Mississippi,2010,0,0.232
+Mississippi,2011,0,0.226
+Mississippi,2012,0,0.219
+Mississippi,2013,0,0.212
+Mississippi,2014,0,0.206
+Mississippi,2015,0,0.200
+Mississippi,2016,0,0.196
+Mississippi,2017,0,0.193
+Mississippi,2018,0,0.190
+Mississippi,2019,0,0.187
+Missouri,2010,0,0.195
+Missouri,2011,0,0.189
+Missouri,2012,0,0.182
+Missouri,2013,0,0.175
+Missouri,2014,0,0.169
+Missouri,2015,0,0.163
+Missouri,2016,0,0.159
+Missouri,2017,0,0.156
+Missouri,2018,0,0.153
+Missouri,2019,0,0.150
+Montana,2010,0,0.188
+Montana,2011,0,0.182
+Montana,2012,0,0.175
+Montana,2013,0,0.168
+Montana,2014,0,0.162
+Montana,2015,0,0.156
+Montana,2016,0,0.152
+Montana,2017,0,0.149
+Montana,2018,0,0.146
+Montana,2019,0,0.143
+Nebraska,2010,0,0.178
+Nebraska,2011,0,0.172
+Nebraska,2012,0,0.165
+Nebraska,2013,0,0.158
+Nebraska,2014,0,0.152
+Nebraska,2015,0,0.146
+Nebraska,2016,0,0.142
+Nebraska,2017,0,0.139
+Nebraska,2018,0,0.136
+Nebraska,2019,0,0.133
+Nevada,2010,1,0.245
+Nevada,2011,1,0.239
+Nevada,2012,1,0.232
+Nevada,2013,1,0.225
+Nevada,2014,1,0.199
+Nevada,2015,1,0.183
+Nevada,2016,1,0.179
+Nevada,2017,1,0.176
+Nevada,2018,1,0.173
+Nevada,2019,1,0.170
+New Hampshire,2010,0,0.168
+New Hampshire,2011,0,0.162
+New Hampshire,2012,0,0.155
+New Hampshire,2013,0,0.148
+New Hampshire,2014,0,0.142
+New Hampshire,2015,0,0.136
+New Hampshire,2016,0,0.132
+New Hampshire,2017,0,0.129
+New Hampshire,2018,0,0.126
+New Hampshire,2019,0,0.123
+New Jersey,2010,1,0.175
+New Jersey,2011,1,0.169
+New Jersey,2012,1,0.162
+New Jersey,2013,1,0.155
+New Jersey,2014,1,0.133
+New Jersey,2015,1,0.119
+New Jersey,2016,1,0.115
+New Jersey,2017,1,0.112
+New Jersey,2018,1,0.109
+New Jersey,2019,1,0.106
+New Mexico,2010,1,0.215
+New Mexico,2011,1,0.209
+New Mexico,2012,1,0.202
+New Mexico,2013,1,0.195
+New Mexico,2014,1,0.169
+New Mexico,2015,1,0.153
+New Mexico,2016,1,0.149
+New Mexico,2017,1,0.146
+New Mexico,2018,1,0.143
+New Mexico,2019,1,0.140
+New York,2010,1,0.185
+New York,2011,1,0.179
+New York,2012,1,0.172
+New York,2013,1,0.165
+New York,2014,1,0.143
+New York,2015,1,0.129
+New York,2016,1,0.125
+New York,2017,1,0.122
+New York,2018,1,0.119
+New York,2019,1,0.116
+North Carolina,2010,0,0.208
+North Carolina,2011,0,0.202
+North Carolina,2012,0,0.195
+North Carolina,2013,0,0.188
+North Carolina,2014,0,0.182
+North Carolina,2015,0,0.176
+North Carolina,2016,0,0.172
+North Carolina,2017,0,0.169
+North Carolina,2018,0,0.166
+North Carolina,2019,0,0.163
+North Dakota,2010,1,0.158
+North Dakota,2011,1,0.152
+North Dakota,2012,1,0.145
+North Dakota,2013,1,0.138
+North Dakota,2014,1,0.119
+North Dakota,2015,1,0.106
+North Dakota,2016,1,0.102
+North Dakota,2017,1,0.099
+North Dakota,2018,1,0.096
+North Dakota,2019,1,0.093
+Ohio,2010,1,0.192
+Ohio,2011,1,0.186
+Ohio,2012,1,0.179
+Ohio,2013,1,0.172
+Ohio,2014,1,0.150
+Ohio,2015,1,0.134
+Ohio,2016,1,0.130
+Ohio,2017,1,0.127
+Ohio,2018,1,0.124
+Ohio,2019,1,0.121
+Oklahoma,2010,0,0.218
+Oklahoma,2011,0,0.212
+Oklahoma,2012,0,0.205
+Oklahoma,2013,0,0.198
+Oklahoma,2014,0,0.192
+Oklahoma,2015,0,0.186
+Oklahoma,2016,0,0.182
+Oklahoma,2017,0,0.179
+Oklahoma,2018,0,0.176
+Oklahoma,2019,0,0.173
+Oregon,2010,1,0.205
+Oregon,2011,1,0.199
+Oregon,2012,1,0.192
+Oregon,2013,1,0.185
+Oregon,2014,1,0.159
+Oregon,2015,1,0.143
+Oregon,2016,1,0.139
+Oregon,2017,1,0.136
+Oregon,2018,1,0.133
+Oregon,2019,1,0.130
+Pennsylvania,2010,0,0.185
+Pennsylvania,2011,0,0.179
+Pennsylvania,2012,0,0.172
+Pennsylvania,2013,0,0.165
+Pennsylvania,2014,0,0.159
+Pennsylvania,2015,0,0.153
+Pennsylvania,2016,0,0.149
+Pennsylvania,2017,0,0.146
+Pennsylvania,2018,0,0.143
+Pennsylvania,2019,0,0.140
+Rhode Island,2010,1,0.172
+Rhode Island,2011,1,0.166
+Rhode Island,2012,1,0.159
+Rhode Island,2013,1,0.152
+Rhode Island,2014,1,0.130
+Rhode Island,2015,1,0.116
+Rhode Island,2016,1,0.112
+Rhode Island,2017,1,0.109
+Rhode Island,2018,1,0.106
+Rhode Island,2019,1,0.103
+South Carolina,2010,0,0.215
+South Carolina,2011,0,0.209
+South Carolina,2012,0,0.202
+South Carolina,2013,0,0.195
+South Carolina,2014,0,0.189
+South Carolina,2015,0,0.183
+South Carolina,2016,0,0.179
+South Carolina,2017,0,0.176
+South Carolina,2018,0,0.173
+South Carolina,2019,0,0.170
+South Dakota,2010,0,0.178
+South Dakota,2011,0,0.172
+South Dakota,2012,0,0.165
+South Dakota,2013,0,0.158
+South Dakota,2014,0,0.152
+South Dakota,2015,0,0.146
+South Dakota,2016,0,0.142
+South Dakota,2017,0,0.139
+South Dakota,2018,0,0.136
+South Dakota,2019,0,0.133
+Tennessee,2010,0,0.205
+Tennessee,2011,0,0.199
+Tennessee,2012,0,0.192
+Tennessee,2013,0,0.185
+Tennessee,2014,0,0.179
+Tennessee,2015,0,0.173
+Tennessee,2016,0,0.169
+Tennessee,2017,0,0.166
+Tennessee,2018,0,0.163
+Tennessee,2019,0,0.160
+Texas,2010,0,0.265
+Texas,2011,0,0.259
+Texas,2012,0,0.252
+Texas,2013,0,0.245
+Texas,2014,0,0.239
+Texas,2015,0,0.233
+Texas,2016,0,0.229
+Texas,2017,0,0.226
+Texas,2018,0,0.223
+Texas,2019,0,0.220
+Utah,2010,0,0.185
+Utah,2011,0,0.179
+Utah,2012,0,0.172
+Utah,2013,0,0.165
+Utah,2014,0,0.159
+Utah,2015,0,0.153
+Utah,2016,0,0.149
+Utah,2017,0,0.146
+Utah,2018,0,0.143
+Utah,2019,0,0.140
+Vermont,2010,1,0.155
+Vermont,2011,1,0.149
+Vermont,2012,1,0.142
+Vermont,2013,1,0.135
+Vermont,2014,1,0.116
+Vermont,2015,1,0.103
+Vermont,2016,1,0.099
+Vermont,2017,1,0.096
+Vermont,2018,1,0.093
+Vermont,2019,1,0.090
+Virginia,2010,0,0.195
+Virginia,2011,0,0.189
+Virginia,2012,0,0.182
+Virginia,2013,0,0.175
+Virginia,2014,0,0.169
+Virginia,2015,0,0.163
+Virginia,2016,0,0.159
+Virginia,2017,0,0.156
+Virginia,2018,0,0.153
+Virginia,2019,0,0.150
+Washington,2010,1,0.198
+Washington,2011,1,0.192
+Washington,2012,1,0.185
+Washington,2013,1,0.178
+Washington,2014,1,0.152
+Washington,2015,1,0.136
+Washington,2016,1,0.132
+Washington,2017,1,0.129
+Washington,2018,1,0.126
+Washington,2019,1,0.123
+West Virginia,2010,1,0.205
+West Virginia,2011,1,0.199
+West Virginia,2012,1,0.192
+West Virginia,2013,1,0.185
+West Virginia,2014,1,0.159
+West Virginia,2015,1,0.143
+West Virginia,2016,1,0.139
+West Virginia,2017,1,0.136
+West Virginia,2018,1,0.133
+West Virginia,2019,1,0.130
+Wisconsin,2010,0,0.178
+Wisconsin,2011,0,0.172
+Wisconsin,2012,0,0.165
+Wisconsin,2013,0,0.158
+Wisconsin,2014,0,0.152
+Wisconsin,2015,0,0.146
+Wisconsin,2016,0,0.142
+Wisconsin,2017,0,0.139
+Wisconsin,2018,0,0.136
+Wisconsin,2019,0,0.133
+Wyoming,2010,0,0.188
+Wyoming,2011,0,0.182
+Wyoming,2012,0,0.175
+Wyoming,2013,0,0.168
+Wyoming,2014,0,0.162
+Wyoming,2015,0,0.156
+Wyoming,2016,0,0.152
+Wyoming,2017,0,0.149
+Wyoming,2018,0,0.146
+Wyoming,2019,0,0.143
