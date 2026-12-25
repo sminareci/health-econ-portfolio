@@ -1,5 +1,15 @@
 # Medicaid Expansion and the Uninsured Rate — DiD Methods Diagnostic
 
+## Executive summary 
+
+**Bottom line:** In this panel, states that expanded Medicaid saw an additional drop of about 2.4 percentage points in their uninsured rate after 2014 compared with states that did not — and there was no sign of the two groups drifting apart before the policy.
+
+- **Question:** Did Medicaid expansion reduce the uninsured rate?
+- **What we did:** We compared expansion states and non-expansion states before and after 2014, using a difference-in-differences design that controls for stable differences between states and for trends common to all states. We also ran a year-by-year event study to check whether the two groups were already diverging before the policy.
+- **What we found:** Expansion states saw an additional ≈2.4 percentage-point decline in the uninsured rate after 2014 (2.2–2.6 pp allowing for sampling uncertainty). Before 2014, the two groups moved almost identically. The effect builds over 2014–2016 and then levels off — consistent with eligible people enrolling over the first year or two.
+- **What it means:** Supports Medicaid expansion as an effective coverage lever, with the largest gains in the first two years after adoption. It also shows why the pre-policy check matters: if the two groups had already been drifting apart, the post-2014 gap could not be attributed to the policy.
+- **Confidence and caveats:** The panel is synthetic (a teaching dataset), so the numbers illustrate the method rather than a real-world effect. Real Medicaid expansion was staggered across states, and a real analysis would use newer staggered-DiD estimators and a wild cluster bootstrap for inference with 50 state clusters.
+
 ## Business question
 Did Medicaid expansion reduce the uninsured rate? More specifically, this repo
 demonstrates the **diagnostic workflow** for a difference-in-differences (DiD)
